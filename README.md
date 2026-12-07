@@ -41,14 +41,12 @@ I'm a web developer and IT analyst programmer focused on turning complex process
 ## GitHub
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=melemmel&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-    <img src="https://github-readme-stats.vercel.app/api?username=melemmel&show_icons=true&include_all_commits=true&hide_border=true&theme=default&rank_icon=github" height="170" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=melemmel&layout=compact&hide_border=true&theme=tokyonight" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melemmel&layout=compact&hide_border=true&theme=default" height="170" alt="Top languages" />
-  </picture>
+  <a href="https://github-readme-stats.vercel.app/api?username=melemmel&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github">
+    <img src="https://github-readme-stats.vercel.app/api?username=melemmel&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github&card_width=420" width="420" height="180" alt="GitHub stats" />
+  </a>
+  <a href="https://github-readme-stats.vercel.app/api/top-langs/?username=melemmel&layout=compact&langs_count=8&hide_border=true&theme=tokyonight">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melemmel&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&card_width=420" width="420" height="180" alt="Top languages used across my public repositories" />
+  </a>
 </p>
 
 <p align="center">
