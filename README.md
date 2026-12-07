@@ -1,80 +1,59 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:333333&height=280&section=header&text=Hi,%20I'm%20Rommel%20Ramos&fontSize=50&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20|%20IT%20Analyst%20Programmer&descAlignY=55&descSize=25&font=Poppins" alt="Header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:111827&height=220&section=header&text=Rommel%20Ramos&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Laravel%20%7C%20React&descSize=20&descAlignY=58" alt="Rommel Ramos — Full-Stack Developer" />
 </div>
 
 <p align="center">
-  <em>Building modern web applications with efficient, scalable solutions</em>
+  <a href="https://romramos.site/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:rommelramos.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/rommel-ramos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/melemmel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=melemmel&label=Profile%20views&color=000000&style=flat" alt="melemmel" />
+  <img src="https://komarev.com/ghpvc/?username=melemmel&label=Profile%20Views&color=111827&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/melemmel?tab=followers"><img src="https://img.shields.io/github/followers/melemmel?label=Followers&style=flat-square&color=111827&logo=github" alt="GitHub followers" /></a>
 </p>
 
----
+## 👋 About Me
 
-## About Me
+I'm a web developer and IT analyst programmer based in **Pasay City, Metro Manila**. I enjoy turning ideas into practical, reliable software—especially modern applications that are scalable, maintainable, and easy to use.
 
-As a web developer and IT analyst programmer, I'm driven by a passion for using technology to solve real-world problems. I specialize in building modern web applications using **Laravel, PHP, JavaScript, and MySQL**, with a focus on creating efficient, scalable solutions.
+- 🔭 Building queue management, library automation, and e-commerce systems
+- 🌱 Deepening my expertise in **Laravel**
+- 🤝 Experienced in collaborative, team-based environments
+- 🎯 Focused on clean code and continuous improvement
 
-I value continuous learning and collaboration, always seeking to expand my technical expertise while working effectively in team environments. My approach combines technical proficiency with a commitment to innovation, ensuring that every project delivers meaningful impact.
+## 🛠️ Tech Stack
 
----
-
-## Current Focus
-
-- Currently deepening my expertise in **Laravel Framework**
-- Building queue management systems, library automation, and e-commerce platforms
-- Based in **Pasay City, Metro Manila**
-
----
-
-## Tech Stack
-
-### Languages
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## Let's Connect
-
-<p align="center">
-  <a href="https://romramos.site/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:rommelramos.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/rommel-ramos" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/melemmel" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,javascript,html,css,laravel,react,bootstrap,tailwind,mysql,git,postman,figma&perline=6" alt="Technology icons" />
 </p>
 
----
+| Languages | Frameworks & Libraries | Databases & Tools |
+|---|---|---|
+| PHP · JavaScript · HTML · CSS | Laravel · React · Bootstrap · Tailwind CSS | MySQL · Git · Postman · Figma |
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <em>"Building solutions that make a difference, one line of code at a time."</em>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=melemmel&show_icons=true&theme=transparent&hide_border=true&title_color=111827&icon_color=2563EB&text_color=374151&ring_color=2563EB" alt="Rommel's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=melemmel&layout=compact&theme=transparent&hide_border=true&title_color=111827&text_color=374151" alt="Top languages" />
+</p>
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaboration, and meaningful software projects.
+
+<p align="center">
+  <a href="https://romramos.site/"><strong>Portfolio</strong></a> ·
+  <a href="mailto:rommelramos.dev@gmail.com"><strong>Email</strong></a> ·
+  <a href="https://linkedin.com/in/rommel-ramos"><strong>LinkedIn</strong></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:333333&height=100&section=footer" alt="Footer" />
+  <em>Building solutions that make a difference, one line of code at a time.</em>
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:111827&height=100&section=footer" alt="Footer" />
+</div>
